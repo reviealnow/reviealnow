@@ -1,4 +1,48 @@
-
+# macOS / filesystem metadata
 .DS_Store
+.AppleDouble
+._*
+
+# Windows metadata
+Thumbs.db
+Desktop.ini
+
+# Python bytecode and test / analysis caches
 __pycache__/
-*.pyc
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local Python environments
+.venv/
+venv/
+
+# Local secrets and credentials (never commit secrets)
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local IDE settings and temporary editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local logs and build outputs
+*.log
+/build/
+/dist/
+*.egg-info/
+
+# Keep README.md, toUpdate.md, SETUP.md, scripts/,
+# .github/workflows/ and assets/ (including generated SVGs) tracked.
