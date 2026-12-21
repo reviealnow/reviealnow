@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 190" role="img" aria-labelledby="t d">
+<title id="t">From connected devices to actionable data</title><desc id="d">Conceptual architecture: Devices, ingestion, storage, analytics, validation.</desc>
+<rect x="1" y="1" width="998" height="188" rx="14" fill="#0b1927" stroke="#315163" stroke-width="2"/>
+<text x="25" y="31" font-family="monospace" font-size="13" letter-spacing="1.5" fill="#7fadc0">SYSTEMS THINKING / CONCEPTUAL ARCHITECTURE</text>
+<g stroke="#3bdcc3" stroke-width="1.6" fill="none"><path d="M190 95H218m-7-5 7 5-7 5 M388 95H416m-7-5 7 5-7 5 M586 95H614m-7-5 7 5-7 5 M784 95H812m-7-5 7 5-7 5"/></g>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<rect x="20" y="49" width="170" height="99" rx="10" fill="#102637" stroke="#31596a"/><text x="105" y="76" font-size="19" font-weight="bold" fill="#6ce4d3">Devices</text><text x="105" y="101" font-size="14" fill="#e1edf4">Wi-Fi / IoT</text><text x="105" y="125" font-size="12" fill="#aac2d0">APs · edge nodes</text>
+<rect x="218" y="49" width="170" height="99" rx="10" fill="#102637" stroke="#31596a"/><text x="303" y="76" font-size="19" font-weight="bold" fill="#6ce4d3">Ingestion</text><text x="303" y="101" font-size="14" fill="#e1edf4">Telemetry / APIs</text><text x="303" y="125" font-size="12" fill="#aac2d0">Serial · REST</text>
+<rect x="416" y="49" width="170" height="99" rx="10" fill="#102637" stroke="#31596a"/><text x="501" y="76" font-size="19" font-weight="bold" fill="#6ce4d3">Storage</text><text x="501" y="101" font-size="14" fill="#e1edf4">Data pipelines</text><text x="501" y="125" font-size="12" fill="#aac2d0">SQL · PostgreSQL</text>
+<rect x="614" y="49" width="170" height="99" rx="10" fill="#102637" stroke="#31596a"/><text x="699" y="76" font-size="19" font-weight="bold" fill="#6ce4d3">Analytics</text><text x="699" y="101" font-size="14" fill="#e1edf4">Data science</text><text x="699" y="125" font-size="12" fill="#aac2d0">Python · charts</text>
+<rect x="812" y="49" width="170" height="99" rx="10" fill="#102637" stroke="#31596a"/><text x="897" y="76" font-size="19" font-weight="bold" fill="#6ce4d3">Validation</text><text x="897" y="101" font-size="14" fill="#e1edf4">Reliability</text><text x="897" y="125" font-size="12" fill="#aac2d0">Tests · CI/CD</text>
+</g><text x="25" y="170" font-family="monospace" font-size="12" fill="#87a8bb">COLLECT → UNDERSTAND → VERIFY → IMPROVE</text></svg>
